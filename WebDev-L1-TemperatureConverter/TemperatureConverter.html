@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <label>Enter Temperature</label>
+
+        <input type="text" id="temperature" placeholder="Enter value">
+
+        <label>Select Input Unit</label>
+        <select id="inputUnit">
+            <option value="C">Celsius (°C)</option>
+            <option value="F">Fahrenheit (°F)</option>
+            <option value="K">Kelvin (K)</option>
+        </select>
+
+        <button onclick="convertTemperature()">Convert</button>
+
+        <p id="error"></p>
+
+        <div class="result">
+            <h3>Converted Values</h3>
+
+            <p id="celsius">Celsius: 0°C</p>
+            <p id="fahrenheit">Fahrenheit: 0°F</p>
+            <p id="kelvin">Kelvin: 0K</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
